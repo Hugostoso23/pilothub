@@ -1,0 +1,1 @@
+Create a free Cloudflare Worker in the Cloudflare dashboard. Replace its code with weather-worker.js and deploy. Copy its HTTPS workers.dev URL into PilotHub > Weather > Weather service setup > Save. Test LPPR. Do not upload private charts to GitHub. PDF viewer uses the browser native renderer; iOS support may vary. Charts are local IndexedDB copies, not synced or backed up.
